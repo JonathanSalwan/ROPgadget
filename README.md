@@ -14,6 +14,10 @@ The easiest way is installing ROPgadget from PyPi:
     $ sudo -H python3 -m pip install ROPgadget
     $ ROPgadget --help
 
+On SLES/openSUSE, replace the apt command with:
+
+    $ sudo zypper install python3-pip
+
 Alternatively you can install ROPgadget from source.
 You have to install [Capstone](http://www.capstone-engine.org/) first.
 
@@ -21,6 +25,10 @@ For the Capstone's installation on nix machine:
 
     $ sudo apt install python3-pip
     $ sudo -H python3 -m pip install capstone
+
+On SLES/openSUSE, replace the apt command with:
+
+    $ sudo zypper install python3-pip
 
 Capstone supports multi-platforms (windows, ios, android, cygwin...). For the cross-compilation,
 please refer to the https://github.com/capstone-engine/capstone/blob/master/COMPILE.TXT file.
