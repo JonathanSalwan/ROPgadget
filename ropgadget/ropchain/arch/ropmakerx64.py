@@ -67,9 +67,9 @@ class ROPMakerX64(object):
             if g.split()[0] == "pop":
                 reg = g.split()[1]
                 try:
-                    print("\tp += pack('<Q', 0x%016x) # padding without overwrite %s" % (regAlreadSetted[reg], reg))
+                    print("p += pack('<Q', 0x%016x) # padding without overwrite %s" % (regAlreadSetted[reg], reg))
                 except KeyError:
-                    print("\tp += pack('<Q', 0x4141414141414141) # padding")
+                    print("p += pack('<Q', 0x4141414141414141) # padding")
 
     def __buildRopChain(self, write4where, popDst, popSrc, xorSrc, xorRax, incRax, popRdi, popRsi, popRdx, syscall):
 
